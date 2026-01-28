@@ -21,7 +21,7 @@ A simple web application that checks for potential drug interactions between two
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/medication-interaction-checker.git
+   git clone https://github.com/sara-iskandar/medication-interaction-checker.git
    cd medication-interaction-checker
    ```
 
